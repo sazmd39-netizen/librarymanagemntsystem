@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 Library Management System</h1>
+    <div class="panel">
+    <h2>📋 Book Issue Records</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Roll Number</th>
+                <th>Book Name</th>
+                <th>Issue Date</th>
+                <th>Return Date</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody id="issueRecords"></tbody>
+    </table>
+</div>
+    <p>Smart Book Management Dashboard</p>
+</header>
+
+<div class="container">
+
+    <div class="dashboard">
+        <div class="card">
+            <h3>Total Books</h3>
+            <h2 id="totalBooks">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Available Books</h3>
+            <h2 id="availableBooks">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Issued Books</h3>
+            <h2 id="issuedBooks">0</h2>
+        </div>
+    </div>
+
+    <div class="panel">
+        <h2>Add New Book</h2>
+
+        <input id="title" placeholder="Book Title">
+        <input id="author" placeholder="Author">
+        <input id="quantity" type="number" min="1" placeholder="Quantity">
+
+        <button onclick="addBook()">Add Book</button>
+    </div>
+
+    <div class="panel">
+        <h2>Book Collection</h2>
+
+        <input id="search" placeholder="Search books..."
+               oninput="displayBooks()">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Author</th>
+                    <th>Available</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="bookList"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
